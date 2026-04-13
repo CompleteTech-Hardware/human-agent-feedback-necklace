@@ -2563,7 +2563,7 @@
 	)
 	(text "Power budget: NeoPixel worst case is 4 x 60mA = 240mA on LED_5V; reserve 4 x 100mA for haptics until prototype current is measured."
 		(exclude_from_sim no)
-		(at 165.1 156.21 0)
+		(at 148.336 159.512 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2585,7 +2585,7 @@
 	)
 	(text "Firmware limit: keep aggregate LED current <=120mA when haptics are active; prohibit full-white/full-bright LEDs with all four motors active."
 		(exclude_from_sim no)
-		(at 177.038 162.306 0)
+		(at 142.494 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2593,17 +2593,6 @@
 			(justify left)
 		)
 		(uuid "5b60e987-351d-4fc7-a810-5774d8d2939c")
-	)
-	(text "U8 mux keeps four fixed-address DRV2605L boards separated on I2C channels 0-3."
-		(exclude_from_sim no)
-		(at 104.14 50.546 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b0220ecd-52dd-4095-9d2b-d4d01f6bdb1a")
 	)
 	(text "Assembly boundary: carrier PCB places BT1, C1-C3, F1, R1, U1, and U4; J1, U2/U5/U6/U7, U3, U8, SW1, LED1-LED4, and M1-M4 are off-board."
 		(exclude_from_sim no)
@@ -2626,6 +2615,17 @@
 			(justify left)
 		)
 		(uuid "7cd83c6f-dce2-4ecd-ba9d-858d992d9f5c")
+	)
+	(text "U8 mux keeps four fixed-address DRV2605L boards separated on I2C channels 0-3."
+		(exclude_from_sim no)
+		(at 104.14 50.546 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0220ecd-52dd-4095-9d2b-d4d01f6bdb1a")
 	)
 	(junction
 		(at 223.52 125.73)
