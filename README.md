@@ -2,12 +2,42 @@
 
 KiCad project for the Human Agent Feedback Necklace by CompleteTech LLC - Timothy Gregg.
 
+Website: https://www.complete.tech
+
 ## Current Design Notes
 
 - Controller: Seeed Studio XIAO ESP32-C6 DIP.
 - LEDs: four cut NeoPixels from one Adafruit 2958 strip, daisy-chained for independent addressability.
 - Haptics: four Adafruit DRV2605L haptic driver boards, each isolated on its own TCA9548A I2C mux channel for independent control.
 - Power: LiPo input, MOSFET switch, Pololu 5 V boost rail for LEDs, and firmware current limits recommended for simultaneous LED and haptic output.
+
+## Assembly Boundary
+
+The KiCad PCB is a carrier/control board, not a single-board implementation of the full wearable. The on-board PCB assembly places only:
+
+- BT1: board-side JST-PH battery connector for the Adafruit 3898 LiPo pack.
+- C1-C3, F1, R1, U1, and U4.
+
+The following are intentionally off-board modules or harnessed parts and are kept in the schematic/BOM for full-product assembly tracking:
+
+- J1: Adafruit 6050 sunken USB-C breakout, wired power-only.
+- LED1-LED4: cut Adafruit 2958 NeoPixel sections, chained U4 Y -> R1 -> LED1 -> LED2 -> LED3 -> LED4.
+- M1-M4: Adafruit 1201 vibration motors.
+- SW1: Pololu 2810 MOSFET switch.
+- U2, U5, U6, U7: Adafruit 2305 DRV2605L haptic boards.
+- U3: Pololu 4941 U3V16F5 boost regulator.
+- U8: Adafruit 2717 TCA9548A I2C mux, with channels 0-3 feeding the four DRV2605L boards.
+
+Use `pcb-fab-bom.csv` for carrier-board assembly. Use the KiCad full BOM for product-level sourcing and harness planning.
+
+## Power Budget
+
+Firmware must enforce the current budget for simultaneous visual and haptic feedback:
+
+- NeoPixel worst case: 4 x 60 mA = 240 mA on `LED_5V` at full-white/full-bright.
+- Haptic reserve before prototype measurement: 4 x 100 mA = 400 mA.
+- Firmware operating target: keep aggregate LED current at or below 120 mA when haptics are active.
+- Prohibited firmware state: all four motors active while LED1-LED4 are full-white/full-bright.
 
 ## Verification
 
@@ -17,4 +47,3 @@ Latest local KiCad checks passed:
 - DRC: 0 violations
 - Unconnected items: 0
 - Schematic parity: 0
-

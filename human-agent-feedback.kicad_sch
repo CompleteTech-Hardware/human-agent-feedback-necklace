@@ -2559,7 +2559,7 @@
 		)
 		(uuid "21e968de-44d3-477a-a7a6-f2d4c10dd877")
 	)
-	(text "Power budget: 4 cut NeoPixels total plus 4 haptics is within the intended rail assumptions if LED brightness is limited."
+	(text "Power budget: NeoPixel worst case is 4 x 60mA = 240mA on LED_5V; reserve 4 x 100mA for haptics until prototype current is measured."
 		(exclude_from_sim no)
 		(at 165.1 156.21 0)
 		(effects
@@ -2581,7 +2581,7 @@
 		)
 		(uuid "5605d407-8abe-4718-89c0-a959fd7cec4c")
 	)
-	(text "Avoid full-white/full-bright LEDs while all four motors run; firmware current limits are still recommended."
+	(text "Firmware limit: keep aggregate LED current <=120mA when haptics are active; prohibit full-white/full-bright LEDs with all four motors active."
 		(exclude_from_sim no)
 		(at 177.038 162.306 0)
 		(effects
@@ -2602,6 +2602,28 @@
 			(justify left)
 		)
 		(uuid "b0220ecd-52dd-4095-9d2b-d4d01f6bdb1a")
+	)
+	(text "Assembly boundary: carrier PCB places BT1, C1-C3, F1, R1, U1, and U4; J1, U2/U5/U6/U7, U3, U8, SW1, LED1-LED4, and M1-M4 are off-board."
+		(exclude_from_sim no)
+		(at 105.156 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d44b2cb-268e-412c-b091-642d8318875c")
+	)
+	(text "Off-board wiring: U8 channels 0-3 feed U2/U5/U6/U7; each driver feeds M1-M4; LED chain is U4 Y -> R1 -> LED1 -> LED2 -> LED3 -> LED4."
+		(exclude_from_sim no)
+		(at 105.156 61.976 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7cd83c6f-dce2-4ecd-ba9d-858d992d9f5c")
 	)
 	(junction
 		(at 223.52 125.73)

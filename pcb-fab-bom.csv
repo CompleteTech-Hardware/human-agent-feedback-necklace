@@ -1,0 +1,8 @@
+Reference,Qty,Value,Footprint,Assembly note
+BT1,1,JST-PH battery connector for Adafruit_3898_LiPo_400mAh,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,Board-side connector only; battery is off-board
+C1,1,0.1uF,Capacitor_SMD:C_0402_1005Metric,On-board decoupling capacitor
+C2 C3,2,220uF,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,On-board LED_5V bulk capacitance
+F1,1,SMD1206P075TSA,Fuse:Fuse_1206_3216Metric,On-board PTC fuse
+R1,1,470R,Resistor_SMD:R_0603_1608Metric,On-board NeoPixel data resistor
+U1,1,XIAO-ESP32-C6-DIP,Seeed_Studio_XIAO_Series:XIAO-ESP32-C6-DIP,On-board controller module/header footprint
+U4,1,SN74AHCT1G125DCKR,Package_TO_SOT_SMD:SOT-353_SC-70-5,On-board LED data level buffer

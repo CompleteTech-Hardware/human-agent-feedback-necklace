@@ -1878,7 +1878,7 @@
 	(segment
 		(start 92 96)
 		(end 92 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "108251e9-c28d-4c68-b7a3-08b5b24d0b96")
@@ -1894,7 +1894,7 @@
 	(segment
 		(start 107 125)
 		(end 107 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "1ec3c2bd-e521-4171-9a75-2b3156fb52cb")
@@ -1902,7 +1902,7 @@
 	(segment
 		(start 128.12 115)
 		(end 128.12 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "2347b601-b6b4-46a6-91ce-2f93ee1e4742")
@@ -1910,7 +1910,7 @@
 	(segment
 		(start 80 130)
 		(end 128.12 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "43e7acd5-1b46-488b-83be-ce73bf93a003")
@@ -1918,7 +1918,7 @@
 	(segment
 		(start 84.162 100.65)
 		(end 80 100.65)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "5b5db1c6-f892-42d7-844d-e2b276243a72")
@@ -1926,7 +1926,7 @@
 	(segment
 		(start 110.08 107.62)
 		(end 110.08 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "8effb259-79a5-4850-abf1-b95d5c15b50a")
@@ -1934,7 +1934,7 @@
 	(segment
 		(start 84.162 100)
 		(end 80 100)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "a2c635bd-cc97-486c-b840-6d2069cd5f21")
@@ -1942,7 +1942,7 @@
 	(segment
 		(start 88.12 115)
 		(end 92 115)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "dd02bc15-8698-4f51-91f2-d82a30d66038")
@@ -1950,7 +1950,7 @@
 	(segment
 		(start 80 100)
 		(end 80 130)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
 		(uuid "ede28654-e14a-4f91-90fe-6d5849c0bb77")
@@ -2030,7 +2030,7 @@
 	(segment
 		(start 90 99.35)
 		(end 90 112)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "29bc23b5-d7c7-4524-83a1-61fc31833bae")
@@ -2038,7 +2038,7 @@
 	(segment
 		(start 123.4 112)
 		(end 123.4 115)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "4e6c97b9-c570-46e5-88a8-866574e268dc")
@@ -2062,7 +2062,7 @@
 	(segment
 		(start 85.838 99.35)
 		(end 90 99.35)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "9584809f-124b-4ab8-b089-55a42f936055")
@@ -2070,7 +2070,7 @@
 	(segment
 		(start 123.4 112)
 		(end 123.4 95)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "b957e9dd-62c1-43db-9690-5529ae4def68")
@@ -2078,7 +2078,7 @@
 	(segment
 		(start 89.52 94)
 		(end 88 94)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "c902c9b6-bc3e-4c9e-ae5f-e686278692a7")
@@ -2086,7 +2086,7 @@
 	(segment
 		(start 88 94)
 		(end 88 96)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "e23dc516-20c3-4d21-8b07-68a9514ff0f9")
@@ -2094,7 +2094,7 @@
 	(segment
 		(start 123.4 115)
 		(end 121.88 115)
-		(width 0.25)
+		(width 0.35)
 		(layer "F.Cu")
 		(net "/LED_5V")
 		(uuid "ec5f829c-2592-4a27-83f8-2f4d80a6b5e2")
@@ -2118,7 +2118,7 @@
 	(segment
 		(start 90 112)
 		(end 123.4 112)
-		(width 0.25)
+		(width 0.35)
 		(layer "B.Cu")
 		(net "/LED_5V")
 		(uuid "d53b17d6-9528-42ee-a78d-05e65051e2ff")
