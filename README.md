@@ -4,6 +4,8 @@ KiCad project for the Human Agent Feedback Necklace by CompleteTech LLC - Timoth
 
 Website: https://www.complete.tech
 
+Repository: https://github.com/CompleteTech-LLC/human-agent-feedback-necklace
+
 ## Current Design Notes
 
 - Controller: Seeed Studio XIAO ESP32-C6 DIP.
