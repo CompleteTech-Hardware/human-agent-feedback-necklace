@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/symbols/Seeed_Studio_XIAO_Series.kicad_sym") (options "") (descr "Seeed Studio XIAO Series symbols"))
+	(lib (name "Adafruit_6050") (type "KiCad") (uri "${KIPRJMOD}/symbols/Adafruit_6050.kicad_sym") (options "") (descr "Adafruit 6050 Sunken USB Type-C breakout symbol"))
+	(lib (name "Adafruit_3898") (type "KiCad") (uri "${KIPRJMOD}/symbols/Adafruit_3898.kicad_sym") (options "") (descr "Adafruit 3898 LiPo battery JST-PH symbol"))
+	(lib (name "Adafruit_2305") (type "KiCad") (uri "${KIPRJMOD}/symbols/Adafruit_2305.kicad_sym") (options "") (descr "Adafruit 2305 DRV2605L haptic motor controller breakout symbol"))
+	(lib (name "Adafruit_1201") (type "KiCad") (uri "${KIPRJMOD}/symbols/Adafruit_1201.kicad_sym") (options "") (descr "Adafruit 1201 vibrating mini motor disc symbol"))
+	(lib (name "Wearable_LED_Addon") (type "KiCad") (uri "${KIPRJMOD}/symbols/Wearable_LED_Addon.kicad_sym") (options "") (descr "Wearable NeoPixel LED add-on symbols"))
+	(lib (name "Adafruit_2717") (type "KiCad") (uri "${KIPRJMOD}/symbols/Adafruit_2717.kicad_sym") (options "") (descr "Adafruit 2717 TCA9548A I2C multiplexer breakout symbol"))
+)

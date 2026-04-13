@@ -1,0 +1,11 @@
+Component: Adafruit Sunken USB Type C Breakout Board - Downstream Connection
+Product ID: 6050
+Product URL: https://www.adafruit.com/product/6050
+Source repo: https://github.com/adafruit/Adafruit-Sunken-USB-Type-C-Breakout-PCB
+Source commit: 4cb1207ddd6eae864f4410d110bac38072e9b895
+Fetched files:
+- Adafruit Sunken USB Type C Breakout.brd
+- Adafruit Sunken USB Type C Breakout.sch
+- README.md
+- license.txt
+- assets/6050.jpg

@@ -1,0 +1,12 @@
+.history/
+human-agent-feedback-backups/
+*.lck
+*.kicad_prl
+
+# Generated review/check artifacts
+netlist.net
+netlist.xml
+svg/
+output-review.png
+output-layout-check.pdf
+

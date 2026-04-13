@@ -1,0 +1,38 @@
+Component: Vibrating Mini Motor Disc
+Product ID: 1201
+Product URL: https://www.adafruit.com/product/1201
+Datasheet URL: https://cdn-shop.adafruit.com/product-files/1201/P1012_datasheet.pdf
+
+Primary import target:
+- Off-board 2-wire eccentric rotating mass vibration motor.
+- For KiCad, represent the motor electrically with a 2-pin motor/load symbol and choose the board-side termination footprint based on how the wires will be attached.
+
+Fetched files:
+- P1012_datasheet.pdf
+- Vibration Motor.fzpz
+- assets/1201-01.jpg
+- assets/1201-02.jpg
+
+Fritzing source repo: https://github.com/adafruit/Fritzing-Library
+Fritzing source commit: 5f455d53061c0360c13ab5f214850b87a4c5d868
+Fetched file:
+- parts/Vibration Motor.fzpz
+
+Checked Adafruit CAD source repo: https://github.com/adafruit/Adafruit_CAD_Parts
+Checked commit: 8913bfbec922c22111a23f6242682342a8238edd
+Result:
+- No PID 1201 3D model was found in the repository tree.
+
+Product page facts:
+- 10 mm diameter, 2.7 mm thick.
+- Rated voltage: 2.5 V to 3.8 V.
+- Adafruit notes the motor vibrates from 2 V up to 5 V in many projects.
+- Current draw listed by Adafruit: 40 mA at 2 V, 60 mA at 3 V, 80 mA at 4 V, 100 mA at 5 V.
+- 11000 RPM at 5 V.
+- Weight: 0.9 g.
+- Red wire is positive, blue wire is negative.
+
+Notes:
+- This is not a PCB breakout, so there is no EagleCAD board/schematic import package to use.
+- The staged Fritzing part is explicitly tied to Adafruit product 1201 in its metadata and defines POS/NEG connectors.
+- Later project integration should choose the physical board termination intentionally: direct solder pads, a 2-pin JST/other connector, or a terminal block.

@@ -1,0 +1,23 @@
+Component: Adafruit Lithium Ion Polymer Battery Ideal For Feathers - 3.7V 400mAh
+Product ID: 3898
+Product URL: https://www.adafruit.com/product/3898
+DigiKey listing: https://www.digikey.com/en/products?mpart=3898&v=1528
+
+Official source files:
+- Battery datasheet: https://cdn-shop.adafruit.com/product-files/3898/3898_specsheet_LP801735_400mAh_3.7V_20161129.pdf
+- MSDS report: https://cdn-shop.adafruit.com/product-files/3898/3898_LP801735+MSDS.pdf
+- UN38.3 report: https://cdn-shop.adafruit.com/product-files/3898/3898_LP801735+UN38.3.pdf
+- Product image: https://cdn-shop.adafruit.com/970x728/3898-05.jpg
+
+KiCad import note:
+This is a cable-terminated off-board battery, not a board module. No Adafruit PCB CAD repository was found for PID 3898. Use a standard KiCad battery symbol and a board-side JST-PH 2-pin jack footprint when adding it to the project.
+
+Recommended KiCad symbols:
+- Device:Battery_Cell
+- Connector_Generic:Conn_01x02
+
+Recommended KiCad footprints:
+- Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical
+- Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal
+- Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical
+- Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal

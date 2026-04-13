@@ -1,0 +1,38 @@
+Component: Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
+Product ID: 2305
+Product URL: https://www.adafruit.com/product/2305
+Guide/downloads URL: https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/downloads
+
+Primary import target:
+- STEMMA QT version EagleCAD schematic and board layout
+
+Source repo: https://github.com/adafruit/Adafruit-DRV2605-PCB
+Source commit: 78a53522699b0f0661ed8fec2f3d5eb2d617e4b0
+Fetched files:
+- Adafruit DRV2605L STEMMA QT.brd
+- Adafruit DRV2605L STEMMA QT.sch
+- README.md
+- license.txt
+- assets/2305.jpg
+
+Fritzing source repo: https://github.com/adafruit/Fritzing-Library
+Fritzing source commit: 5f455d53061c0360c13ab5f214850b87a4c5d868
+Fetched files:
+- Adafruit DRV2605L Haptic Motor Controller - STEMMA QT.fzpz
+
+3D model source repo: https://github.com/adafruit/Adafruit_CAD_Parts
+3D model source commit: 8913bfbec922c22111a23f6242682342a8238edd
+Fetched files:
+- 3d/2305 DRV2605L.f3d
+- 3d/2305 DRV2605L.step
+- 3d/2305 DRV2605L.stl
+- assets/2305-DRV2605L.jpg
+
+Datasheet:
+- drv2605l.pdf from https://cdn-learn.adafruit.com/assets/assets/000/113/382/original/drv2605l.pdf?1658415948=
+
+Notes:
+- The product page identifies this as Product ID 2305.
+- The board is an I2C haptic motor controller breakout using TI DRV2605L.
+- The product page lists dimensions as 25.8mm x 17.8mm x 4.6mm.
+- The Eagle source repo also contains original non-STEMMA-QT files, but those were not staged because the product link is the STEMMA QT / Qwiic version.
