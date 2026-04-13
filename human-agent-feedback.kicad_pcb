@@ -11,6 +11,8 @@
 		(title "Human Agent Feedback Necklace")
 		(date "2026-04-12")
 		(company "CompleteTech LLC - Timothy Gregg")
+		(comment 1 "Website: https://www.complete.tech")
+		(comment 2 "Repository: https://github.com/CompleteTech-LLC/human-agent-feedback-necklace")
 	)
 	(layers
 		(0 "F.Cu" signal)

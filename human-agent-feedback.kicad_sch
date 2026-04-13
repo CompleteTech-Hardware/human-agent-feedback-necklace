@@ -8,6 +8,8 @@
 		(title "Human Agent Feedback Necklace")
 		(date "2026-04-12")
 		(company "CompleteTech LLC - Timothy Gregg")
+		(comment 1 "Website: https://www.complete.tech")
+		(comment 2 "Repository: https://github.com/CompleteTech-LLC/human-agent-feedback-necklace")
 	)
 	(lib_symbols
 		(symbol "Adafruit_1201:Adafruit_1201_Vibrating_Mini_Motor_Disc"
