@@ -2,6 +2,12 @@
 
 KiCad project for the Human Agent Feedback Necklace by CompleteTech LLC - Timothy Gregg.
 
+State: hardware design, unknown whether built; last commit 2026-04-13. The repo holds the KiCad schematic, PCB, custom symbols and footprint, and BOM. It contains no firmware.
+
+## Open the project
+
+Requires a recent KiCad release (schematic file format version 20260306). Open `human-agent-feedback.kicad_pro` in KiCad. `output.pdf` is a PDF in the repo root and `pcb-fab-bom.csv` is the carrier-board BOM. Vendor reference files for the off-board modules are under `imports/`.
+
 Website: https://www.complete.tech
 
 Repository: https://github.com/CompleteTech-LLC/human-agent-feedback-necklace
