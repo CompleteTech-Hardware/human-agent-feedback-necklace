@@ -1,3 +1,5 @@
+![Icon of a square microchip with pins on every side, in royal blue with azure dots and a gold square at its center](docs/images/banner.png)
+
 # Human Agent Feedback Necklace
 
 KiCad project for the Human Agent Feedback Necklace by CompleteTech LLC - Timothy Gregg.

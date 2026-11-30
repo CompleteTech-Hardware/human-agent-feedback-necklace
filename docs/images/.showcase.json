@@ -1,0 +1,76 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "8b9b63598293d8d74bef962884b2205db6c1d986a4fb0e10a362ee91538531cb",
+ "inputs": {
+  "description": "KiCad design for a wearable that gives AI agents a physical signal channel (ESP32-C6 and NeoPixels).",
+  "icon_sha256": "1b5d5696f01f016170329b73db1cd9b42a79fbf4ebed7d86a201ce8382c92514",
+  "language": null,
+  "license": null,
+  "override_sha256": null,
+  "owner": "CompleteTech-LLC-AI-Research",
+  "repo": "human-agent-feedback-necklace",
+  "topics": [
+   "complete-tech",
+   "esp32",
+   "hardware",
+   "kicad",
+   "neopixel",
+   "pcb",
+   "wearable"
+  ],
+  "type": "research",
+  "visibility": "private"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 132485,
+   "chips": [
+    {
+     "box": [
+      520,
+      237.2,
+      122.4,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Hardware"
+    },
+    {
+     "box": [
+      654.4,
+      237.2,
+      95.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Project"
+    },
+    {
+     "box": [
+      762.0,
+      237.2,
+      94.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "GitHub"
+    }
+   ],
+   "fingerprint": "8b9b63598293d8d74bef962884b2205db6c1d986a4fb0e10a362ee91538531cb",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1208949348,
+   "scale": 2,
+   "sha256": "470a765e53596d760a0b7788ebfeccc9c297a47219398f4e17a98d1442b82fd6"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
