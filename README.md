@@ -1,12 +1,46 @@
-![Icon of a square microchip with pins on every side, in royal blue with azure dots and a gold square at its center](docs/images/banner.png)
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="human-agent-feedback-necklace by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech AI Research** · [All repositories](https://github.com/CompleteTech-LLC-AI-Research) · [Contributing](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/SECURITY.md) · Internal
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # Human Agent Feedback Necklace
+
+<!-- showcase:badges:start -->
+![Type Hardware](https://img.shields.io/badge/type-Hardware-005ADD)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=44bf48e989d40bb625c172e21dda5f1d6b438830d40a5f2b21f5a51ca59aed5a -->
+**Build a KiCad wearable design for visible feedback from an AI agent.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> Internal CompleteTech LLC repository. Not for distribution.
+
+## About
 
 KiCad project for the Human Agent Feedback Necklace by CompleteTech LLC - Timothy Gregg.
 
 State: hardware design, unknown whether built; last commit 2026-04-13. The repo holds the KiCad schematic, PCB, custom symbols and footprint, and BOM. It contains no firmware.
 
-## Open the project
+## Ownership
+
+Owner: @CompleteDotTech · Organization: CompleteTech-LLC-AI-Research
+
+## Notes
+
+### Open the project
 
 Requires a recent KiCad release (schematic file format version 20260306). Open `human-agent-feedback.kicad_pro` in KiCad. `output.pdf` is a PDF in the repo root and `pcb-fab-bom.csv` is the carrier-board BOM. Vendor reference files for the off-board modules are under `imports/`.
 
@@ -14,14 +48,14 @@ Website: https://www.complete.tech
 
 Repository: https://github.com/CompleteTech-LLC/human-agent-feedback-necklace
 
-## Current Design Notes
+### Current Design Notes
 
 - Controller: Seeed Studio XIAO ESP32-C6 DIP.
 - LEDs: four cut NeoPixels from one Adafruit 2958 strip, daisy-chained for independent addressability.
 - Haptics: four Adafruit DRV2605L haptic driver boards, each isolated on its own TCA9548A I2C mux channel for independent control.
 - Power: LiPo input, MOSFET switch, Pololu 5 V boost rail for LEDs, and firmware current limits recommended for simultaneous LED and haptic output.
 
-## Assembly Boundary
+### Assembly Boundary
 
 The KiCad PCB is a carrier/control board, not a single-board implementation of the full wearable. The on-board PCB assembly places only:
 
@@ -40,7 +74,7 @@ The following are intentionally off-board modules or harnessed parts and are kep
 
 Use `pcb-fab-bom.csv` for carrier-board assembly. Use the KiCad full BOM for product-level sourcing and harness planning.
 
-## Power Budget
+### Power Budget
 
 Firmware must enforce the current budget for simultaneous visual and haptic feedback:
 
@@ -49,7 +83,7 @@ Firmware must enforce the current budget for simultaneous visual and haptic feed
 - Firmware operating target: keep aggregate LED current at or below 120 mA when haptics are active.
 - Prohibited firmware state: all four motors active while LED1-LED4 are full-white/full-bright.
 
-## Verification
+### Verification
 
 Latest local KiCad checks passed:
 
@@ -57,3 +91,29 @@ Latest local KiCad checks passed:
 - DRC: 0 violations
 - Unconnected items: 0
 - Schematic parity: 0
+
+## License
+
+<!-- showcase:license -->
+<!-- showcase:license:sha256=dbe50831044e6f12aafbab53f112bfd6840fc64f12e1cdfd20b3d1686142ee30 -->
+<!-- showcase:license:body:start -->
+Proprietary. Copyright (c) 2026 CompleteTech LLC. All rights reserved.
+<!-- showcase:license:body:end -->
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

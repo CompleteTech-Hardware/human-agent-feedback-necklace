@@ -22,6 +22,18 @@
   "visibility": "private"
  },
  "outputs": {
+  "README.md": {
+   "bytes": 5139,
+   "fingerprint": "982c99fc846ddb27504a09b7b2a35243906fe60ab8c5914308a3c61aecb7ada0",
+   "repository_id": 1208949348,
+   "sha256": "79324aa5e4a4430fb502d6603b09bc516cb13e4aebced1e02fd4ecdf10edfe42",
+   "staged_description": {
+    "live_description_sha256": "dce6985cc348a5cb6b7ffc3717611101a5df2f498449e840a97866c096bb5924",
+    "sha256": "30a7fee9876f2f41b1f24b811a16661238a80f126efe4f9bbd159582bf4c53a2",
+    "text": "Build a KiCad wearable design for visible feedback from an AI agent."
+   },
+   "tagline_sha256": "2c36e468a6013b607676d381f0e2b2aafbc7edfa3bd5d23d2ade6c9e52d1661f"
+  },
   "banner.png": {
    "bytes": 132485,
    "chips": [
@@ -68,6 +80,17 @@
    "repository_id": 1208949348,
    "scale": 2,
    "sha256": "470a765e53596d760a0b7788ebfeccc9c297a47219398f4e17a98d1442b82fd6"
+  },
+  "card.svg": {
+   "bytes": 23926,
+   "fingerprint": "85cb49a0bd4a68638256aa34e77b0a7d7fe1c6327ea36445f8bec79366835818",
+   "repository_id": 1208949348,
+   "sha256": "86fc83131ff40ffa7fe46d8baa9a3ad950b8d2eb4d0b7e534a9120ef1ca335d7",
+   "staged_description": {
+    "live_description_sha256": "dce6985cc348a5cb6b7ffc3717611101a5df2f498449e840a97866c096bb5924",
+    "sha256": "30a7fee9876f2f41b1f24b811a16661238a80f126efe4f9bbd159582bf4c53a2",
+    "text": "Build a KiCad wearable design for visible feedback from an AI agent."
+   }
   }
  },
  "schema": 1,
