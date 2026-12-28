@@ -1,73 +1,131 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "8b9b63598293d8d74bef962884b2205db6c1d986a4fb0e10a362ee91538531cb",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Build a necklace that lets AI agents signal through lights and vibration, from KiCad files for an ESP32-C6 board.",
+   "icon_sha256": "06a6638bbb8a9a493134a6e9e8d6a06831fb253009746970a93bc2f1c36fc481",
+   "language": null,
+   "license": null,
+   "override_sha256": "8cbbf7e019a01d9852ddda905e0e30439f7e3477d61b08515899574d59d15a8e",
+   "owner": "CompleteTech-Hardware",
+   "repo": "human-agent-feedback-necklace",
+   "topics": [
+    "complete-tech",
+    "completetech",
+    "esp32",
+    "hardware",
+    "kicad",
+    "neopixel",
+    "pcb",
+    "wearable",
+    "wearables"
+   ],
+   "type": "hardware",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "09e5ba18abf10a517c53a686694c47d8dcfb378a19b26068dfbbd320bcc890b4"
+   },
+   "docs/images/banner.png": {
+    "sha256": "bcfb4106f10bfa8804a06aa58b77963f1ad0d7c7b5105c3a41a8715a4e1c3c6c"
+   },
+   "docs/images/card.svg": {
+    "sha256": "8b697013390bcb1993e6f0bb5556e387d6a9ad5f0b1ff27f5aea22aabe3340d7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
  "inputs": {
-  "description": "KiCad design for a wearable that gives AI agents a physical signal channel (ESP32-C6 and NeoPixels).",
-  "icon_sha256": "1b5d5696f01f016170329b73db1cd9b42a79fbf4ebed7d86a201ce8382c92514",
+  "description": "Build a necklace that lets AI agents signal through lights and vibration, from KiCad files for an ESP32-C6 board.",
+  "icon_sha256": "06a6638bbb8a9a493134a6e9e8d6a06831fb253009746970a93bc2f1c36fc481",
   "language": null,
   "license": null,
-  "override_sha256": null,
-  "owner": "CompleteTech-LLC-AI-Research",
+  "override_sha256": "8cbbf7e019a01d9852ddda905e0e30439f7e3477d61b08515899574d59d15a8e",
+  "owner": "CompleteTech-Hardware",
   "repo": "human-agent-feedback-necklace",
   "topics": [
    "complete-tech",
+   "completetech",
    "esp32",
    "hardware",
    "kicad",
    "neopixel",
    "pcb",
-   "wearable"
+   "wearable",
+   "wearables"
   ],
-  "type": "research",
-  "visibility": "private"
+  "type": "hardware",
+  "visibility": "public"
  },
  "outputs": {
   "banner.png": {
-   "bytes": 132485,
+   "bytes": 126397,
    "chips": [
     {
      "box": [
       520,
       237.2,
-      122.4,
+      243.3,
       38
      ],
      "kind": "key",
-     "source": "cli",
-     "text": "Hardware"
+     "source": "override",
+     "text": "Four lights, four motors"
     },
     {
      "box": [
-      654.4,
+      775.3,
       237.2,
-      95.6,
+      87.2,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Project"
-    },
-    {
-     "box": [
-      762.0,
-      237.2,
-      94.8,
-      38
-     ],
-     "kind": "attr",
-     "source": "cli",
-     "text": "GitHub"
+     "source": "override",
+     "text": "KiCad"
     }
    ],
-   "fingerprint": "8b9b63598293d8d74bef962884b2205db6c1d986a4fb0e10a362ee91538531cb",
-   "icon_source": "cli",
+   "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+   "icon_source": "repo",
    "px": [
     2560,
     720
    ],
    "repository_id": 1208949348,
    "scale": 2,
-   "sha256": "470a765e53596d760a0b7788ebfeccc9c297a47219398f4e17a98d1442b82fd6"
+   "sha256": "bcfb4106f10bfa8804a06aa58b77963f1ad0d7c7b5105c3a41a8715a4e1c3c6c"
+  },
+  "card.svg": {
+   "bytes": 28438,
+   "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+   "repository_id": 1208949348,
+   "sha256": "8b697013390bcb1993e6f0bb5556e387d6a9ad5f0b1ff27f5aea22aabe3340d7"
+  }
+ },
+ "provenance": {
+  "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+  "first_run_at": "2026-12-28T23:11:58Z",
+  "last_changed_at": "2026-12-28T23:11:58Z",
+  "last_run_at": "2026-12-28T23:11:58Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Hardware/human-agent-feedback-necklace",
+   "kind": "repo"
   }
  },
  "schema": 1,
