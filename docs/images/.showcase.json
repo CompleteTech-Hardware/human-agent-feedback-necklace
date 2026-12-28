@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Build a necklace that lets AI agents signal through lights and vibration, from KiCad files for an ESP32-C6 board.",
    "icon_sha256": "06a6638bbb8a9a493134a6e9e8d6a06831fb253009746970a93bc2f1c36fc481",
    "language": null,
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "8cbbf7e019a01d9852ddda905e0e30439f7e3477d61b08515899574d59d15a8e",
    "owner": "CompleteTech-Hardware",
    "repo": "human-agent-feedback-necklace",
@@ -27,7 +27,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "09e5ba18abf10a517c53a686694c47d8dcfb378a19b26068dfbbd320bcc890b4"
+    "sha256": "5d42a13f9c49ffbcff6197090e765c2ddcfe2375d48ff2d153cab6cb7777eaf0"
    },
    "docs/images/banner.png": {
     "sha256": "bcfb4106f10bfa8804a06aa58b77963f1ad0d7c7b5105c3a41a8715a4e1c3c6c"
@@ -40,12 +40,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+ "fingerprint": "eb218c2bf56427bdb9e77dadd7f83b80477dafb1db37ce272bd64489a0d7d3cd",
  "inputs": {
   "description": "Build a necklace that lets AI agents signal through lights and vibration, from KiCad files for an ESP32-C6 board.",
   "icon_sha256": "06a6638bbb8a9a493134a6e9e8d6a06831fb253009746970a93bc2f1c36fc481",
   "language": null,
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "8cbbf7e019a01d9852ddda905e0e30439f7e3477d61b08515899574d59d15a8e",
   "owner": "CompleteTech-Hardware",
   "repo": "human-agent-feedback-necklace",
@@ -90,7 +90,7 @@
      "text": "KiCad"
     }
    ],
-   "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+   "fingerprint": "eb218c2bf56427bdb9e77dadd7f83b80477dafb1db37ce272bd64489a0d7d3cd",
    "icon_source": "repo",
    "px": [
     2560,
@@ -102,18 +102,18 @@
   },
   "card.svg": {
    "bytes": 28438,
-   "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+   "fingerprint": "eb218c2bf56427bdb9e77dadd7f83b80477dafb1db37ce272bd64489a0d7d3cd",
    "repository_id": 1208949348,
    "sha256": "8b697013390bcb1993e6f0bb5556e387d6a9ad5f0b1ff27f5aea22aabe3340d7"
   }
  },
  "provenance": {
-  "fingerprint": "792b31c384ad9a30257bf892e8f256fe7d4d44611663ea9154ad08227b89539e",
+  "fingerprint": "eb218c2bf56427bdb9e77dadd7f83b80477dafb1db37ce272bd64489a0d7d3cd",
   "first_run_at": "2026-12-28T23:11:58Z",
-  "last_changed_at": "2026-12-28T23:11:58Z",
-  "last_run_at": "2026-12-28T23:11:58Z",
+  "last_changed_at": "2026-12-28T23:48:48Z",
+  "last_run_at": "2026-12-28T23:48:48Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",

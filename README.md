@@ -14,6 +14,7 @@
 
 <!-- showcase:badges:start -->
 ![Type Hardware](https://img.shields.io/badge/type-Hardware-005ADD)
+![License CC-BY-4.0](https://img.shields.io/badge/license-CC--BY--4.0-64748B)
 <!-- showcase:badges:end -->
 
 <!-- showcase:tagline:start -->
@@ -84,6 +85,14 @@ Firmware must enforce the current budget for simultaneous visual and haptic feed
 - Haptic reserve before prototype measurement: 4 x 100 mA = 400 mA.
 - Firmware operating target: keep aggregate LED current at or below 120 mA when haptics are active.
 - Prohibited firmware state: all four motors active while LED1-LED4 are full-white/full-bright.
+
+## License
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE).
+Copyright (c) 2026 CompleteTech LLC. CompleteTech names and logos are reserved.
+
+The vendor files in `imports/` and `footprints/` are not covered. They keep their own
+licenses, such as CC BY-SA 3.0 for the Adafruit boards (see the `license.txt` next to them).
 
 <!-- showcase:credit:start -->
 <!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
