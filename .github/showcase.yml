@@ -1,0 +1,7 @@
+for: CompleteTech-Hardware/human-agent-feedback-necklace
+subtitle: KiCad design for a light and vibration agent signal
+chips:
+  key:
+  - Four lights, four motors
+  attrs:
+  - KiCad
